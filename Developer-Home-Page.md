@@ -5,6 +5,7 @@ This page provides information on developing the Magic Lantern Android Studio pa
 * [Build Application Framework Base Library](#build-application-framework-base-library)
   * [Export Jars](#export-jars)
     * [Export Sources Jar](#export-sources-jar)
+  * [Build min3d Aar](#build-min3d-aar)
   * [Stage Jars](#stage-jars)
 * [Unit Testing](#unit-testing)
 
