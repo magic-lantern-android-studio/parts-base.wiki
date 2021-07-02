@@ -14,8 +14,8 @@ This page provides information on developing the Magic Lantern Android Studio **
 
 The following Magic Lantern Android Studio libraries must first be built prior to building the parts.jar library.
 
-* [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page)
-* [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page)
+* Android Magic Lantern Core Math Utility Library, **mlmath.jar** (see build instructions for [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page))
+* Android Magic Lantern Core Runtime Engine Library, **mlert.jar** (see build instructions for [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page))
 
 ## Build Application Framework Base Library
 
