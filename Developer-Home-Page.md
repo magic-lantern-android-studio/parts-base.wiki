@@ -1,4 +1,4 @@
-This page provides information on developing the Magic Lantern Android Studio parts library.
+This page provides information on developing the Magic Lantern Android Studio **parts.jar** library.
 
 # Table of Contents
 
